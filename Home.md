@@ -40,7 +40,7 @@ Lien vers le script Python : script.py
 
 ## Démonstration
 
-Une vidéo montrant le fonctionnement du script est disponible à ce lien : Démonstration vidéo
+Une vidéo montrant le fonctionnement du script est disponible à ce lien : https://youtu.be/LIFWvaHF3jk
 
 
 ## Utilisation de l’IA générative
