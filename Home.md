@@ -34,9 +34,6 @@ Lien vers le script Python : script.py
 
 `python script.py example.com -o resultat.txt`
 
-### Combinaison des options :
-
-`python script.py example.com -p -o resultat.txt`
 
 ## Démonstration
 
